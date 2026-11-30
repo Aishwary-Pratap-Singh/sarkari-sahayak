@@ -41,4 +41,4 @@ Voice removes the middleman by doing what the middleman does, for free, and turn
 
 ## Status
 
-Registered as a product idea. Not built yet.
+Registered as a product idea. Prototype built.
