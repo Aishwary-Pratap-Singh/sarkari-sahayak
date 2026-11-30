@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>सरकारी सहायक · Sarkari Sahayak</title>
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>सरकारी सहायक</h1>
+        <p>Government schemes, just by speaking</p>
+        <span id="statusPill" class="status-pill">तैयार</span>
+      </header>
+
+      <div id="prompt" class="prompt" aria-live="polite">
+        लोड हो रहा है…
+      </div>
+
+      <div id="transcript" class="transcript" aria-live="polite">
+        <span class="hint">आपकी बात यहाँ दिखेगी</span>
+      </div>
+
+      <div class="mic-wrap">
+        <button id="micBtn" class="mic" type="button" aria-label="माइक्रोफ़ोन">
+          माइक
+        </button>
+      </div>
+
+      <div class="yn">
+        <button id="yesBtn" class="yes" type="button">हाँ</button>
+        <button id="noBtn" class="no" type="button">नहीं</button>
+      </div>
+
+      <div id="cards" class="cards" aria-label="योजना कार्ड"></div>
+
+      <section id="summaryCard" class="summary-card" aria-label="आवेदन सारांश" hidden></section>
+
+      <div id="savedRefs" class="saved-refs" aria-label="सेव किए गए आवेदन" hidden></div>
+
+      <div class="examples" aria-label="उदाहरण">
+        <button type="button" data-example="kamla">
+          <strong>कमला</strong>
+          हम 58 साल के हैं। मर्द नहीं रहे। BPL card है। गैस नहीं है।
+        </button>
+        <button type="button" data-example="ramesh">
+          <strong>रमेश</strong>
+          मैं किसान हूँ। 2 बीघा जमीन। उम्र 45।
+        </button>
+        <button type="button" data-example="shabana">
+          <strong>शबाना</strong>
+          I am 32, from Bihar. Please speak in English.
+        </button>
+        <button type="button" data-example="babulal">
+          <strong>बाबूलाल</strong>
+          मेरी उम्र बहत्तर साल है। राशन कार्ड… पता नहीं।
+        </button>
+      </div>
+
+      <details class="settings">
+        <summary>Optional model key</summary>
+        <label>
+          Base URL
+          <input id="llmBase" type="url" placeholder="https://api.openai.com/v1" />
+        </label>
+        <label>
+          API key
+          <input id="llmKey" type="password" autocomplete="off" placeholder="sk-…" />
+        </label>
+        <label>
+          Model
+          <input id="llmModel" type="text" placeholder="gpt-4o-mini" />
+        </label>
+        <button id="saveLlm" type="button">Save</button>
+      </details>
+    </div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
